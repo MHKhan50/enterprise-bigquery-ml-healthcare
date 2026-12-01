@@ -97,6 +97,9 @@ can differ slightly (different solver and regularisation) and are not reported h
 - One snapshot of a public table; the data changes as HRSA updates designations.
 - Association only; nothing here says why an area is short of clinicians.
 
+## Licence
+Code: MIT (see [`LICENSE`](LICENSE)). The HRSA tables are US government public data in BigQuery's public datasets and keep their own terms.
+
 ## Author
 Muzammal Hussain, Software Engineer, Data Scientist and AI Researcher. GitHub: [MHKhan50](https://github.com/MHKhan50),
 ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)
