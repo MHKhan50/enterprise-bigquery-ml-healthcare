@@ -100,9 +100,11 @@ can differ slightly (different solver and regularisation) and are not reported h
 ## Licence
 Code: MIT (see [`LICENSE`](LICENSE)). The HRSA tables are US government public data in BigQuery's public datasets and keep their own terms.
 
-## Author
-Muzammal Hussain, Software Engineer, Data Scientist and AI Researcher. GitHub: [MHKhan50](https://github.com/MHKhan50),
-ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)
-
 ## Citation
 See [`CITATION.cff`](CITATION.cff). Version 2.0.1: https://doi.org/10.5281/zenodo.23980154. Version 1.0.0 (has leakage): https://doi.org/10.5281/zenodo.23272224
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
