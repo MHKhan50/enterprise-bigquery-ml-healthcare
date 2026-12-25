@@ -1,6 +1,7 @@
 # BigQuery ML: Health Professional Shortage Area analytics
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23980154.svg)](https://doi.org/10.5281/zenodo.23980154)
+[![tests](https://github.com/MHKhan50/enterprise-bigquery-ml-healthcare/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/enterprise-bigquery-ml-healthcare/actions/workflows/tests.yml)
 
 SQL-first machine learning on the US Health Resources and Services Administration (HRSA) shortage area tables in
 BigQuery's public data, with BigQuery ML models and a Kaggle notebook that repeats the analysis in Python.
